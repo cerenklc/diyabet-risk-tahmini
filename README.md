@@ -10,6 +10,26 @@ Pima Indians Diabetes veri seti üzerinde, bir kişinin bazı sağlık ölçüml
 - **Hedef sütun:** `Outcome` (1: diyabet, 0: sağlıklı). Veride sağlıklı kişiler yaklaşık %65, diyabetliler yaklaşık %35.
 - **Özellikler:** Pregnancies, Glucose, BloodPressure, SkinThickness, Insulin, BMI, DiabetesPedigreeFunction, Age.
 
+## Veri Seti Hakkında
+
+Veri, Amerika'daki Arizona eyaletinde yaşayan Pima topluluğu üzerinde yürütülen uzun süreli bir çalışmadan gelir. Bu topluluğun diyabet oranının yüksek olması nedeniyle, 1965'ten beri Amerika'daki NIDDK (Ulusal Diyabet, Sindirim ve Böbrek Hastalıkları Enstitüsü) tarafından izlenmektedir. Çalışmada katılımcılar düzenli aralıklarla standart muayenelerden geçmiş, bu muayenelerde oral glukoz tolerans testi de yapılmıştır. Diyabet tanısı, Dünya Sağlık Örgütü ölçütlerine göre konmuştur.
+
+Veri seti, bu çalışmanın 21 yaş ve üzeri kadınlardan oluşan bir alt kümesidir.
+
+**Sütunların anlamı:**
+
+| Sütun | Açıklama |
+|---|---|
+| Pregnancies | Hamilelik sayısı |
+| Glucose | Oral glukoz tolerans testinde 2. saatteki plazma glukozu (mg/dL) |
+| BloodPressure | Diyastolik kan basıncı (mm Hg) |
+| SkinThickness | Triceps deri kıvrım kalınlığı (mm) |
+| Insulin | 2. saatteki serum insülin değeri (mu U/ml) |
+| BMI | Vücut kitle indeksi (kg/m²) |
+| DiabetesPedigreeFunction | Ailesel diyabet geçmişine dayalı risk skoru |
+| Age | Yaş (yıl) |
+| Outcome | Beş yıl içinde diyabet başlangıcı (1: evet, 0: hayır) |
+
 ## Veri Temizliği
 
 Glukoz, kan basıncı, cilt kalınlığı, insülin ve BMI sütunlarında 0 değerleri vardı. Bu değerler fizyolojik olarak mümkün olmadığı için eksik veri olarak kabul edildi.
