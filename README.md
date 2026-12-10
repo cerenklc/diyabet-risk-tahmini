@@ -92,7 +92,7 @@ source venv/bin/activate          # Windows: venv\Scripts\activate
 pip install pandas scikit-learn matplotlib jupyter
 ```
 
-Veri dosyasını `data/diabetes.csv` olarak koy. Notebook'u çalıştırmak için:
+Veri dosyası (`data/diabetes.csv`) repoyla birlikte gelir. Notebook'u çalıştırmak için:
 
 ```bash
 jupyter notebook
